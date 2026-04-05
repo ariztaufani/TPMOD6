@@ -5,13 +5,16 @@ class Program
 {
     static void Main(string[] args)
     {
-        SayaMusicTrack track1 = new SayaMusicTrack("Sayamusictrack");
+        SayaMusicTrack track = new SayaMusicTrack("SayaMusicTrack");
 
-        track1.IncreasePlayCount(10);
-        track1.IncreasePlayCount(5);
+        track.IncreasePlayCount(5000000);
+        track.PrintTrackDetails();
 
-        track1.PrintTrackDetails();
+        for (int i = 0; i < 300; i++)
+        {
+            track.IncreasePlayCount(10000000);
+        }
 
-        Console.ReadLine();
+        track.PrintTrackDetails();
     }
 }
